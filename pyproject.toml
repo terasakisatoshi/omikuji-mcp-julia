@@ -6,9 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "juliacall>=0.9.24",
-    "mcp[cli]>=1.8.0",
+    "mcp[cli]>=1.30,<2",
     "numpy>=2.2.5",
-    "pillow>=11.2.1",
+    "pillow>=13",
 ]
 
 [dependency-groups]
@@ -16,3 +16,6 @@ dev = [
     "ipykernel>=6.29.5",
     "ipython>=9.2.0",
 ]
+
+[tool.uv]
+constraint-dependencies = ["filelock>=4.3.0"]
